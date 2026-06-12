@@ -1,0 +1,12 @@
+{
+  "name": "survey-live-tracker",
+  "version": "2.0.0",
+  "description": "Survey link tracker with Excel/CSV upload and server-side backstage link checking.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
